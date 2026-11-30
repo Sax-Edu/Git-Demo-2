@@ -6,5 +6,6 @@ public class Main {
 
         System.out.println("cool feature");
         System.out.println("cool feature");
+        System.out.println("cool feature2");
     }
 }
