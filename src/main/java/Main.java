@@ -4,5 +4,7 @@ public class Main {
         System.out.println("Ändring 1");
         System.out.println("Ändring 2");
 
+        System.out.println("cool feature");
+        System.out.println("cool feature");
     }
 }
